@@ -20,8 +20,6 @@
 
 </div>
 
----
-
 <!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
@@ -66,8 +64,6 @@ const aaditya = {
 - 🌱 Exploring AI-powered applications and modern development technologies.
 - 🎯 Focused on building impactful products and becoming a better engineer.
 
----
-
 <!-- ===================== TECH STACK ===================== -->
 
 ## 🛠️ Tech Stack & Tools
@@ -102,8 +98,6 @@ const aaditya = {
 <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,androidstudio" />
 </p>
 
----
-
 <!-- ===================== EXPERIENCE ===================== -->
 
 ## 💼 Professional Experience
@@ -115,8 +109,6 @@ const aaditya = {
 - Worked with MongoDB, Redis caching, and third-party integrations.
 - Investigated and resolved production issues through backend debugging and root cause analysis.
 - Built backend workflows for driver onboarding, verification, payouts, and notifications.
-
----
 
 <!-- ===================== GITHUB STATISTICS ===================== -->
 
@@ -135,8 +127,6 @@ const aaditya = {
 
 </div>
 
----
-
 <!-- ===================== CONTRIBUTION GRAPH ===================== -->
 
 ## 📈 Contribution Activity
@@ -147,8 +137,6 @@ const aaditya = {
 
 </div>
 
----
-
 <!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
 ## 🐍 Contribution Snake
@@ -158,8 +146,6 @@ const aaditya = {
 <img src="https://raw.githubusercontent.com/aaditya-kumar-mittal/aaditya-kumar-mittal/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
 </div>
-
----
 
 <!-- ===================== CONNECT ===================== -->
 
