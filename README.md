@@ -118,36 +118,6 @@ const aaditya = {
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">Pagely</h3>
-<div align="center">
-<a href="https://github.com/Aaditya-Kumar-Mittal/Pagely">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaditya-kumar-mittal&repo=Pagely&theme=tokyonight&hide_border=true" />
-</a>
-<p>PDF composer built with React, TypeScript, Vite, Zustand, and Tailwind CSS.</p>
-</div>
-</td>
-
-<td width="50%">
-<h3 align="center">Coy SDE Assignment</h3>
-<div align="center">
-<a href="https://github.com/Aaditya-Kumar-Mittal/Coy-SDE-Intern-Assignment">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaditya-kumar-mittal&repo=Coy-SDE-Intern-Assignment&theme=tokyonight&hide_border=true" />
-</a>
-<p>Full-stack application built using React, Node.js, Express, and MongoDB.</p>
-</div>
-</td>
-</tr>
-</table>
-
----
-
 <!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
@@ -201,7 +171,7 @@ const aaditya = {
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<a href="https://www.linkedin.com/in/aadityakumarmittal/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
